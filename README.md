@@ -1,8 +1,8 @@
 # Jakub Dzwoniarski
 
-Buduję narzędzia do automatyzacji procesów, integracji API i pracy z danymi. Łączę problem biznesowy z implementacją, walidacją i testami.
+Buduję narzędzia IT do automatyzacji procesów, integracji API oraz pracy z danymi. Rozwiązuje problemy biznesowe za pomocą technologii.
 
-**JavaScript / TypeScript · Node.js · Python**
+**JavaScript / TypeScript · Node.js · Python · GO**
 
 **[Otwórz interaktywne demo portalu →](https://dzwoniar.github.io/portal-projektowy-demo/)** Zmień status zadania, przełącz widok klienta i sprawdź symulację powiadomienia. Bez konta i konfiguracji.
 
