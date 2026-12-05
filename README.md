@@ -12,7 +12,7 @@ UWAGA: Dużo jest tutaj ubitych pomysłów na których się uczyłem. Możesz tr
 Zapraszam. 
 
 
-**JavaScript / TypeScript · Node.js · Python · GO**
+**Python · GO · JavaScript / TypeScript**
 
 **[Otwórz interaktywne demo portalu →](https://dzwoniar.github.io/portal-projektowy-demo/)** Zmień status zadania, przełącz widok klienta i sprawdź symulację powiadomienia. Bez konta i konfiguracji.
 
