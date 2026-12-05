@@ -1,26 +1,18 @@
 # Jakub Dzwoniarski
 
-Portfolio poniżej to cmentarz pomysłów na których się uczyłem. 
+Profil, który widzisz to cmentarz pomysłów biznesowych. Najczęściej z marketingu lub sprzedaży, bo to z nich się wywodzę. 
 
-Najważniejsze dla mnie było rozwiązanie problemu i dobre decyzje w architekturze programu, a NIE idealna czystość w kodzie.
 
---- 
+Portfolio tutaj skupia się na rozwiązaniach IT i decyzjach architektonicznych w oprogramowaniu a NIE na perfekcji w kodzie.
 
-UWAGA!:
 
-Starsze repozytoria mogą zawierać rażące błędy lub totalny SLOP z AI..
+UWAGA: Dużo jest tutaj ubitych pomysłów na których się uczyłem. Możesz trafić na slop z AI, zanim programowałem manualnie.
 
-- Nie poprawiałem starych projektów po aktualizacji swojej wiedzy.
-- Najczęściej z poprawą wiedzy i wnioskami budowałem coś nowego.
-- Roboczo przyjmijmy, że nowe repozytorium znaczy bardziej aktualny stan wiedzy.  
 
---- 
+Zapraszam. 
 
-Zapraszam! :) 
 
---- 
-
-**Python · Linux · Git · GO · SQL · JavaScript / TypeScript**
+**Python · GO · JavaScript / TypeScript**
 
 <br>
 
@@ -90,4 +82,4 @@ Zakres MVP i wymagania środowiska opisuje dokument README w każdym projekcie.
 | --- | --- | --- |
 | [Asteroids](https://github.com/dzwoniar/Asteroids-MANUAL-Game) | Gra: sterowanie statkiem, pociski, kolizje i podział asteroid. | Python · Pygame |
 | Platforma nauki prawa jazdy | WebApp do nauki przepisów i przygotowania do egzaminu na prawo jazdy. *Kod wkrótce publicznie.* | Next.js · Go · PostgreSQL |
-| TechSupport | Zgłoszenie pomocy technicznej → instrukcja krok po kroku. *Kod wkrótce publicznie.* | TypeScript · Node.js |
+| [TechSupport](https://github.com/dzwoniar/techsupport-demo) | Zgłoszenie pomocy technicznej → instrukcja krok po kroku. [Makieta do przeklikania](https://dzwoniar.github.io/techsupport-demo/) | TypeScript · Node.js |
