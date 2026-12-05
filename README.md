@@ -81,5 +81,5 @@ Zakres MVP i wymagania środowiska opisuje dokument README w każdym projekcie.
 | Projekt | Co robi | Stack |
 | --- | --- | --- |
 | [Asteroids](https://github.com/dzwoniar/Asteroids-MANUAL-Game) | Gra: sterowanie statkiem, pociski, kolizje i podział asteroid. | Python · Pygame |
-| Platforma nauki prawa jazdy | WebApp do nauki przepisów i przygotowania do egzaminu na prawo jazdy. *Kod wkrótce publicznie.* | Next.js · Go · PostgreSQL |
+| [Platforma nauki prawa jazdy](https://github.com/dzwoniar/platforma-nauki-prawa-jazdy-demo) | WebApp do nauki przepisów i przygotowania do egzaminu na prawo jazdy. [Makieta do przeklikania](https://dzwoniar.github.io/platforma-nauki-prawa-jazdy-demo/) | Next.js · Go · PostgreSQL |
 | [TechSupport](https://github.com/dzwoniar/techsupport-demo) | Zgłoszenie pomocy technicznej → instrukcja krok po kroku. [Makieta do przeklikania](https://dzwoniar.github.io/techsupport-demo/) | TypeScript · Node.js |
