@@ -28,7 +28,7 @@ Zapraszam.
 | **ROZWIĄZANIE** | Aplikacja do maskowania danych wrażliwych. USE-CASE: prawnik, który ma sporządzić pismo procesowe do sądu, może zamaskować dane klienta i potem legalnie wrzucić dokument klienta z celem sporządzenia pisma. |
 | **EFEKT** | Automatyzacja zadań z danymi bez naruszania prawa o przetwarzaniu danych osobowych. Pisma, które przyspieszają realizację projektów i nie naginają prawa. |
 
-**Zobacz:** [Strona produktu](https://anomy-desk-landing.vercel.app) · *React · Vite · Tailwind*
+**Zobacz:** [Makieta do przeklikania](https://dzwoniar.github.io/anomy-demo/) · [Kod](https://github.com/dzwoniar/anomy-demo) · [Strona produktu](https://anomy-desk-landing.vercel.app) · *TypeScript · Bun · React*
 
 <br>
 
