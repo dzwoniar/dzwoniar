@@ -14,36 +14,19 @@ Zapraszam.
 
 **Python · GO · JavaScript / TypeScript**
 
-**[Otwórz interaktywne demo portalu →](https://dzwoniar.github.io/portal-projektowy-demo/)** Zmień status zadania, przełącz widok klienta i sprawdź symulację powiadomienia. Bez konta i konfiguracji.
 
-## Wybrane projekty
+## MOJE ULUBIONE PROJEKTY: 
 
-| Projekt | Co rozwiązuje | Co sprawdzić |
+| PROBLEM | ROZWIĄZANIE | EFEKT |
 | --- | --- | --- |
-| [Astoka](https://github.com/dzwoniar/astoka) | Materiał wideo → projekt, transkrypcja i propozycje highlightów (MVP) | Next.js 16, FastAPI, Celery i PostgreSQL; kontrakty API, zadania asynchroniczne i testy Python |
-| [Portal Projektowy Demo](https://github.com/dzwoniar/portal-projektowy-demo) | Wspólny plan pracy klienta i zespołu: zadania, komentarze, KPI i outbox | Adapter danych w pamięci, ograniczenia widoków, bezpieczne renderowanie DOM; 6 testów |
-| [Faktury Cashflow](https://github.com/dzwoniar/faktury-cashflow)<br>[Otwórz dashboard](https://dzwoniar.github.io/faktury-cashflow/) | Faktury i płatności CSV → rozrachunki, prognoza przepływów i dashboard HTML | Kwoty w groszach, daty, częściowe płatności, deterministyczność; 61 testów |
-| [Raport Kliencki PL](https://github.com/dzwoniar/raport-kliencki-pl)<br>[Otwórz raport](https://dzwoniar.github.io/raport-kliencki-pl/) | Meta Ads CSV i feedback klienta → KPI oraz raport decyzyjny HTML | Walidacja lejka, źródła danych i jawne N/A; 14 testów |
 
-Każde z tych repozytoriów ma instrukcję uruchomienia, mapę kodu i CI. Dane demonstracyjne są syntetyczne, a zakres MVP i wymagania środowiska opisuje README każdego projektu.
+1. Anomy.pl -- Aplikacja do maskowania danych wrażliwych. Umożliwia automatyzację zadań z danymi bez naruszania prawa o przetwarzaniu danych osobowych. USE-CASE: Prawnik, który ma sporządzić pismo procesowe do sądu może zamaskować dane klienta i potem legalnie wrzucić dokument klienta z celem sporządzenia pisma, które  przyspieszają realizację projektów i nie naginają prawa.     
 
-## Więcej kodu
+2. Portal Klienta ASTOKA -- Dedykowany CRM / narzędzie do zarządzania projektami w Agencji Marketingowej ''z lotu ptaka''. Umożliwia to śledzenie postępów klienta, reagowania na jego lub zespołu opóźnienia i zaangażowanie klienta w ten projekt. Śledzi ono realizację zadań, wyniki wspólnych działań oraz wysyła powiadomienia w razie opóźnień, braku dokumentów lub konieczności ''reanimacji'' współpracy, gdy ta przestaje się angażować. Wszyłem tu dużo Agentów AI, którzy żyją w aplikacji.     
+3. Tablica Automatyzacji A100K -- Płynny Dashboard dla Agentów AI w dziale IT. Rozwiązuję to problem chaosu projektowego przy wdrażaniu rozwiązań przez dział IT w którym pracowałem. Było to środowisko dla agentów, gdzie każdy mógł podpiąć swoje AI i autonomicznie zmieniać postępy ticketów (czeka na decyzję / piłka po Twojej stronie / w realizacji / do sprawdzenia itp.) -- Wdrożyłem tutaj także elementy powiadomień problemów i zbierania ich w listę. Problem w Portalu klienta --> nowy ticket w tej tablicy. Mój agent definiował problem na bazie logów --> szukał dziury w systemie oraz wracał z przyczynami --> Agent tworzył rozwiązanie od podstaw lub informował jaką decyzję ktoś musi zweryfikować, powiadamiając innego Agenta AI osoby w zespole IT.
 
-- [Lead Magnet Express](https://github.com/dzwoniar/lead-magnet-express) — brief JSON + SVG → landing; opcjonalny Worker MailerLite, walidacja formularza i testy integracji na atrapach.
-- [AI Tech Tutor](https://github.com/dzwoniar/ai-tech-tutor) — lokalny transkrypt JSONL → instrukcja Markdown/HTML; parser, cykl sesji i testy offline.
-- [Mój Mały Wszechświat](https://github.com/dzwoniar/my-max-universe) i [Asteroids](https://github.com/dzwoniar/Asteroids-MANUAL-Game) — gry w Canvas 2D oraz Pythonie/Pygame.
+Każdy projekt ma instrukcję testu, mapę kodu i CI. 
+Dane w demo są sztuczne. 
+Zakres MVP i wymagania środowiska opisuje dokument README w każdym projekcie.
 
-<details>
-<summary>O repozytorium profilu i wcześniejszym landing page</summary>
-
-To repozytorium wyświetla README profilu i zachowuje wcześniejszy prototyp „Darmowy Audyt Marketingu” w [index.html](index.html). HTML, CSS i JavaScript są w jednym pliku, a fonty pochodzą z Google Fonts. Formularz tylko waliduje dane i zmienia widok; nie ma odbiornika zgłoszeń.
-
-```sh
-git clone https://github.com/dzwoniar/dzwoniar.git
-cd dzwoniar
-python -m http.server 8000 --bind 127.0.0.1
-```
-
-Podgląd: [http://127.0.0.1:8000](http://127.0.0.1:8000). Używaj danych testowych.
-
-</details>
+PET PROJECTS: 
