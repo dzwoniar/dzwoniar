@@ -1,18 +1,18 @@
 # Jakub Dzwoniarski
 
-Profil, który widzisz to cmentarz pomysłów biznesowych. Najczęściej z marketingu lub sprzedaży, bo to z nich się wywodzę. 
+Portfolio poniżej to cmentarz pomysłów na których się uczyłem -- swoje skupienie kierowałem głównie na rozwiązanie problemu biznesowego lub prywatnego oraz na decyzjach w architekturze oprogramowania -- a NIE na perfekcyjnej czystości w kodzie.
 
+UWAGA!:
 
-Portfolio tutaj skupia się na rozwiązaniach IT i decyzjach architektonicznych w oprogramowaniu a NIE na perfekcji w kodzie.
+Możesz trafić na SLOP z AI i głupie błędy po których porzucałem jakiś projekt. 
 
-
-UWAGA: Dużo jest tutaj ubitych pomysłów na których się uczyłem. Możesz trafić na slop z AI, zanim programowałem manualnie.
-
+- Nie poprawiałem starych projektów po aktualizacji wiedzy.
+- Najczęściej z nową wiedzą budowałem coś innego.
+- Roboczo przyjmijmy, że nowszee repozytorium oznacza aktualny stan mojej wiedzy! :) 
 
 Zapraszam. 
 
-
-**Python · GO · JavaScript / TypeScript**
+**Python · Linux · Git · GO · SQL · JavaScript / TypeScript**
 
 <br>
 
