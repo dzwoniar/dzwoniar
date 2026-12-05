@@ -1,16 +1,24 @@
 # Jakub Dzwoniarski
 
-Portfolio poniżej to cmentarz pomysłów na których się uczyłem -- swoje skupienie kierowałem głównie na rozwiązanie problemu biznesowego lub prywatnego oraz na decyzjach w architekturze oprogramowania -- a NIE na perfekcyjnej czystości w kodzie.
+Portfolio poniżej to cmentarz pomysłów na których się uczyłem. 
+
+Najważniejsze dla mnie było rozwiązanie problemu i dobre decyzje w architekturze programu, a NIE idealna czystość w kodzie.
+
+--- 
 
 UWAGA!:
 
-Możesz trafić na SLOP z AI i głupie błędy po których porzucałem jakiś projekt. 
+Starsze repozytoria mogą zawierać rażące błędy lub totalny SLOP z AI..
 
-- Nie poprawiałem starych projektów po aktualizacji wiedzy.
-- Najczęściej z nową wiedzą budowałem coś innego.
-- Roboczo przyjmijmy, że nowszee repozytorium oznacza aktualny stan mojej wiedzy! :) 
+- Nie poprawiałem starych projektów po aktualizacji swojej wiedzy.
+- Najczęściej z poprawą wiedzy i wnioskami budowałem coś nowego.
+- Roboczo przyjmijmy, że nowe repozytorium znaczy bardziej aktualny stan wiedzy.  
 
-Zapraszam. 
+--- 
+
+Zapraszam! :) 
+
+--- 
 
 **Python · Linux · Git · GO · SQL · JavaScript / TypeScript**
 
