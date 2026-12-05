@@ -2,9 +2,12 @@
 
 Profil, który widzisz to cmentarz pomysłów biznesowych. Najczęściej z marketingu lub sprzedaży, bo to z nich się wywodzę. 
 
+
 Portfolio tutaj skupia się na rozwiązaniach IT i decyzjach architektonicznych w oprogramowaniu a NIE na perfekcji w kodzie.
 
+
 UWAGA: Dużo jest tutaj ubitych pomysłów na których się uczyłem. Możesz trafić na slop z AI, zanim programowałem manualnie.
+
 
 Zapraszam. 
 
